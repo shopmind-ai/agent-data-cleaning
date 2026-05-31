@@ -1,0 +1,10 @@
+[
+  {"name": "  跑步鞋 Nike Air Max  ", "price": "￥299", "category": "鞋子", "stock": "true", "sku": "NK-001"},
+  {"name": "跑步鞋NikeAirMax", "price": "299.00", "category": "运动鞋", "stock": true, "sku": "NK-001B"},
+  {"name": "Camping Tent Pro", "price": "$89.99", "category": "outdoor gear", "stock": "50", "sku": "CT-010"},
+  {"name": "露营帐篷专业版", "price": "589", "category": "户外/露营", "stock": null, "sku": "CT-010-CN"},
+  {"name": "健身手套", "price": "free", "category": "健身", "stock": "20", "sku": "GV-005"},
+  {"name": "", "price": "199", "category": "运动", "stock": "10", "sku": "XX-000"},
+  {"name": "瑜伽垫加厚", "price": "￥158.00", "category": "瑜伽", "stock": "35", "sku": "YG-002"},
+  {"name": "Yoga Mat Premium", "price": "22.99", "category": "yoga & fitness", "stock": "35", "sku": "YG-002-EN"}
+]
